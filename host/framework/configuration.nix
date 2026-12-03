@@ -132,18 +132,18 @@ in {
 
     kanata = {
       enable = true;
-      keyboards.internalKeyboard = {
-        devices = [
-          # internal laptop keyboard (same as before)
-          "/dev/input/by-path/platform-i8042-serio-0-event-kbd"
-
-          # external IQUNIX keyboard over the USB‑C dock (stable across ports)
-          "/dev/input/by-id/usb-RDR_IQUNIX_MG65_Mechanical_Keyboard-event-kbd"
-
-          "/dev/input/by-id/usb-BY_Tech_NuPhy_Halo96-event-kbd"
-
-          "/dev/input/by-id/usb-Logitech_USB_Receiver-if02-event-kbd"
-        ];
+      keyboards.default = {
+        # devices = [
+        #   # internal laptop keyboard (same as before)
+        #   "/dev/input/by-path/platform-i8042-serio-0-event-kbd"
+        #
+        #   # external IQUNIX keyboard over the USB‑C dock (stable across ports)
+        #   "/dev/input/by-id/usb-RDR_IQUNIX_MG65_Mechanical_Keyboard-event-kbd"
+        #
+        #   "/dev/input/by-id/usb-BY_Tech_NuPhy_Halo96-event-kbd"
+        #
+        #   "/dev/input/by-id/usb-Logitech_USB_Receiver-if02-event-kbd"
+        # ];
 
         extraDefCfg = "process-unmapped-keys yes";
         config = ''
